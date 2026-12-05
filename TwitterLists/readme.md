@@ -30,13 +30,13 @@ With the accounts they run or founded right after them.
 23. [@jack_daniel](https://x.com/jack_daniel): Security BSides co-founder (see the BSides section)
 
 ## People and community accounts
-24. [@CorpsTigris](https://x.com/CorpsTigris)
-25. [@sherrod_im](https://x.com/sherrod_im)
-26. ### [@MATHEW_DEV](https://x.com/mathew_dev)
-27. [@Cthulhu_Answers](https://x.com/Cthulhu_Answers)
-28. [@rekdt](https://x.com/rekdt)
-29. [@xgigglypuff](https://x.com/xgigglypuff)
-30. [@traceix](https://x.com/traceix)
+24. [@NotNordgaren](https://x.com/NotNordgaren): The Bingus Man
+25. [@CorpsTigris](https://x.com/CorpsTigris)
+26. [@sherrod_im](https://x.com/sherrod_im)
+27. ### [@MATHEW_DEV](https://x.com/mathew_dev)
+28. [@Cthulhu_Answers](https://x.com/Cthulhu_Answers)
+29. [@rekdt](https://x.com/rekdt)
+30. [@xgigglypuff](https://x.com/xgigglypuff)
 31. [@0xTib3rius](https://x.com/0xTib3rius)
 32. [@McGrewSecurity](https://x.com/McGrewSecurity)
 33. [@medus4](https://x.com/medus4)
@@ -109,104 +109,106 @@ With the accounts they run or founded right after them.
 
 ## Groups and collectives
 100. [@vxunderground](https://x.com/vxunderground): vx-underground
-101. [@uwu_underground](https://x.com/uwu_underground)
-102. [@NeuroDivhackers](https://x.com/NeuroDivhackers): Neurodiverse Hackers
-103. [@CTI_Updates](https://x.com/CTI_Updates)
-104. [@CyberWarriorSt1](https://x.com/CyberWarriorSt1): Cyber Warrior Studios
-105. [@PensacolaCyber](https://x.com/PensacolaCyber): Pensacola Cyber Army
-106. [@NotNordgaren](https://x.com/NotNordgaren): The Bingus Man
+101. [@traceix](https://x.com/traceix)
+102. [@vxgiveaways](https://x.com/vxgiveaways)
+103. [@uwu_underground](https://x.com/uwu_underground)
+104. [@NeuroDivhackers](https://x.com/NeuroDivhackers): Neurodiverse Hackers
+105. [@CTI_Updates](https://x.com/CTI_Updates)
+106. [@CyberWarriorSt1](https://x.com/CyberWarriorSt1): Cyber Warrior Studios
+107. [@PensacolaCyber](https://x.com/PensacolaCyber): Pensacola Cyber Army
 
 ## Companies and training
-107. [@HuntressLabs](https://x.com/HuntressLabs): Huntress
-108. [@bishopfox](https://x.com/bishopfox): Bishop Fox
-109. [@Threatgen](https://x.com/Threatgen): ThreatGEN
-110. [@ThreatGEN_RvB](https://x.com/ThreatGEN_RvB): ThreatGEN Red vs. Blue
-111. [@DionTraining](https://x.com/DionTraining): Jason Dion's training company
-112. [@PentesterLab](https://x.com/PentesterLab)
-113. [@Hak5](https://x.com/Hak5)
-114. [@BHinfoSecurity](https://x.com/BHinfoSecurity): Black Hills Information Security
-115. [@Antisy_Training](https://x.com/Antisy_Training): Antisyphon Training
-116. [@offsectraining](https://x.com/offsectraining): OffSec
+108. [@HuntressLabs](https://x.com/HuntressLabs): Huntress
+109. [@bishopfox](https://x.com/bishopfox): Bishop Fox
+110. [@Threatgen](https://x.com/Threatgen): ThreatGEN
+111. [@ThreatGEN_RvB](https://x.com/ThreatGEN_RvB): ThreatGEN Red vs. Blue
+112. [@DionTraining](https://x.com/DionTraining): Jason Dion's training company
+113. [@PentesterLab](https://x.com/PentesterLab)
+114. [@Hak5](https://x.com/Hak5)
+115. [@BHinfoSecurity](https://x.com/BHinfoSecurity): Black Hills Information Security
+116. [@Antisy_Training](https://x.com/Antisy_Training): Antisyphon Training
+117. [@offsectraining](https://x.com/offsectraining): OffSec
 
 ## Bug bounty and practice platforms
-117. [@Hacker0x01](https://x.com/Hacker0x01): HackerOne
-118. [@Bugcrowd](https://x.com/Bugcrowd)
-119. [@intigriti](https://x.com/intigriti): Intigriti
-120. [@hackthebox_eu](https://x.com/hackthebox_eu): Hack The Box
-121. [@hackthissite](https://x.com/hackthissite): HackThisSite
+118. [@Hacker0x01](https://x.com/Hacker0x01): HackerOne
+119. [@Bugcrowd](https://x.com/Bugcrowd)
+120. [@intigriti](https://x.com/intigriti): Intigriti
+121. [@hackthebox_eu](https://x.com/hackthebox_eu): Hack The Box
+122. [@tryhackme](https://x.com/tryhackme): TryHackMe
+123. [@hackthissite](https://x.com/hackthissite): HackThisSite
 
 ## Certifications and professional organizations
-122. [@CompTIA](https://x.com/CompTIA)
-123. [@ISACANews](https://x.com/ISACANews): ISACA
-124. [@ISC2](https://x.com/ISC2)
-125. [@SANSInstitute](https://x.com/SANSInstitute): SANS Institute
-126. [@sans_isc](https://x.com/sans_isc): SANS Internet Storm Center
-127. [@SANS_EDU](https://x.com/SANS_EDU): SANS Technology Institute
-128. [@SANSEMEA](https://x.com/SANSEMEA): SANS Europe, Middle East and Africa
-129. [@sansforensics](https://x.com/sansforensics)
-130. [@SANSDefense](https://x.com/SANSDefense)
-131. [@SANSCloudSec](https://x.com/SANSCloudSec)
-132. [@SANSICS](https://x.com/SANSICS)
-133. [@SANSOffensive](https://x.com/SANSOffensive)
-134. [@owasp](https://x.com/owasp): OWASP
+124. [@CompTIA](https://x.com/CompTIA)
+125. [@ISACANews](https://x.com/ISACANews): ISACA
+126. [@ISC2](https://x.com/ISC2)
+127. [@SANSInstitute](https://x.com/SANSInstitute): SANS Institute
+128. [@sans_isc](https://x.com/sans_isc): SANS Internet Storm Center
+129. [@SANS_EDU](https://x.com/SANS_EDU): SANS Technology Institute
+130. [@SANSEMEA](https://x.com/SANSEMEA): SANS Europe, Middle East and Africa
+131. [@sansforensics](https://x.com/sansforensics)
+132. [@SANSDefense](https://x.com/SANSDefense)
+133. [@SANSCloudSec](https://x.com/SANSCloudSec)
+134. [@SANSICS](https://x.com/SANSICS)
+135. [@SANSOffensive](https://x.com/SANSOffensive)
+136. [@owasp](https://x.com/owasp): OWASP
 
 ## Competitions
-135. [@NationalCCDC](https://x.com/NationalCCDC): National Collegiate Cyber Defense Competition
-136. [@NatlCyberLeague](https://x.com/NatlCyberLeague): National Cyber League
-137. [@Cyber_Skyline](https://x.com/Cyber_Skyline): Cyber Skyline
+137. [@NationalCCDC](https://x.com/NationalCCDC): National Collegiate Cyber Defense Competition
+138. [@NatlCyberLeague](https://x.com/NatlCyberLeague): National Cyber League
+139. [@Cyber_Skyline](https://x.com/Cyber_Skyline): Cyber Skyline
 
 ## Tools, privacy and browsers
-138. [@ExploitDB](https://x.com/ExploitDB): Exploit Database
-139. [@metasploit](https://x.com/metasploit): Metasploit
-140. [@torproject](https://x.com/torproject): Tor Project
-141. [@firefox](https://x.com/firefox): Firefox
-142. [@brave](https://x.com/brave): Brave
-143. [@operagxofficial](https://x.com/operagxofficial): Opera GX
+140. [@ExploitDB](https://x.com/ExploitDB): Exploit Database
+141. [@metasploit](https://x.com/metasploit): Metasploit
+142. [@torproject](https://x.com/torproject): Tor Project
+143. [@firefox](https://x.com/firefox): Firefox
+144. [@brave](https://x.com/brave): Brave
+145. [@operagxofficial](https://x.com/operagxofficial): Opera GX
 
 ## DEF CON
 The main account, DEF CON Groups (the official local chapters), DEF CON Group Gulf Coast and the villages, from the village list on defcon.org.
 
-144. [@defcon](https://x.com/defcon): DEF CON
-145. [@defcongroups](https://x.com/defcongroups): DEF CON Groups
-146. [@DCGulfCoast](https://x.com/DCGulfCoast): DEF CON Group Gulf Coast
-147. [@RedTeamVillage_](https://x.com/RedTeamVillage_): Red Team Village
-148. [@BlueTeamVillage](https://x.com/BlueTeamVillage): Blue Team Village
-149. [@AdversaryVillag](https://x.com/AdversaryVillag): Adversary Village
-150. [@SecureAerospace](https://x.com/SecureAerospace): Aerospace Village
-151. [@aivillage_dc](https://x.com/aivillage_dc): AI Village
-152. [@DC_BHV](https://x.com/DC_BHV): Biohacking Village
-153. [@BugBountyDEFCON](https://x.com/BugBountyDEFCON): Bug Bounty Village
-154. [@CarHackVillage](https://x.com/CarHackVillage): Car Hacking Village
-155. [@cloudvillage_dc](https://x.com/cloudvillage_dc): Cloud Village
-156. [@DDV_DC](https://x.com/DDV_DC): Data Duplication Village
-157. [@GameHackingGG](https://x.com/GameHackingGG): GameHacking.GG
-158. [@HamRadioVillage](https://x.com/HamRadioVillage): Ham Radio Village
-159. [@DC_HHV](https://x.com/DC_HHV): Hardware Hacking and Soldering Skills Village
-160. [@ICS_Village](https://x.com/ICS_Village): ICS Village
-161. [@toool](https://x.com/toool): Lock Pick Village
-162. [@MaritimeVillage](https://x.com/MaritimeVillage): Maritime Hacking Village
-163. [@physsec](https://x.com/physsec): Physical Security Village
-164. [@quantum_village](https://x.com/quantum_village): Quantum Village
-165. [@rfhackers](https://x.com/rfhackers): Radio Frequency Village
-166. [@ReconVillage](https://x.com/ReconVillage): Recon Village
-167. [@sec_defcon](https://x.com/sec_defcon): Social Engineering Community Village
-168. [@TelecomVillage](https://x.com/TelecomVillage): Telecom Village
-169. [@VotingVillageDC](https://x.com/VotingVillageDC): Voting Village
+146. [@defcon](https://x.com/defcon): DEF CON
+147. [@defcongroups](https://x.com/defcongroups): DEF CON Groups
+148. [@DCGulfCoast](https://x.com/DCGulfCoast): DEF CON Group Gulf Coast
+149. [@RedTeamVillage_](https://x.com/RedTeamVillage_): Red Team Village
+150. [@BlueTeamVillage](https://x.com/BlueTeamVillage): Blue Team Village
+151. [@AdversaryVillag](https://x.com/AdversaryVillag): Adversary Village
+152. [@SecureAerospace](https://x.com/SecureAerospace): Aerospace Village
+153. [@aivillage_dc](https://x.com/aivillage_dc): AI Village
+154. [@DC_BHV](https://x.com/DC_BHV): Biohacking Village
+155. [@BugBountyDEFCON](https://x.com/BugBountyDEFCON): Bug Bounty Village
+156. [@CarHackVillage](https://x.com/CarHackVillage): Car Hacking Village
+157. [@cloudvillage_dc](https://x.com/cloudvillage_dc): Cloud Village
+158. [@DDV_DC](https://x.com/DDV_DC): Data Duplication Village
+159. [@GameHackingGG](https://x.com/GameHackingGG): GameHacking.GG
+160. [@HamRadioVillage](https://x.com/HamRadioVillage): Ham Radio Village
+161. [@DC_HHV](https://x.com/DC_HHV): Hardware Hacking and Soldering Skills Village
+162. [@ICS_Village](https://x.com/ICS_Village): ICS Village
+163. [@toool](https://x.com/toool): Lock Pick Village
+164. [@MaritimeVillage](https://x.com/MaritimeVillage): Maritime Hacking Village
+165. [@physsec](https://x.com/physsec): Physical Security Village
+166. [@quantum_village](https://x.com/quantum_village): Quantum Village
+167. [@rfhackers](https://x.com/rfhackers): Radio Frequency Village
+168. [@ReconVillage](https://x.com/ReconVillage): Recon Village
+169. [@sec_defcon](https://x.com/sec_defcon): Social Engineering Community Village
+170. [@TelecomVillage](https://x.com/TelecomVillage): Telecom Village
+171. [@VotingVillageDC](https://x.com/VotingVillageDC): Voting Village
 
 ## Security BSides
 The main account and some of the larger and Florida chapters.
 
-170. [@SecurityBSides](https://x.com/SecurityBSides): Security BSides
-171. [@BSidesLV](https://x.com/BSidesLV): BSides Las Vegas
-172. [@BSidesSF](https://x.com/BSidesSF): BSides San Francisco
-173. [@BSidesTampa](https://x.com/BSidesTampa): BSides Tampa
-174. [@BsidesORL](https://x.com/BsidesORL): BSides Orlando
-175. [@BSidesJax](https://x.com/BSidesJax): BSides Jacksonville
+172. [@SecurityBSides](https://x.com/SecurityBSides): Security BSides
+173. [@BSidesLV](https://x.com/BSidesLV): BSides Las Vegas
+174. [@BSidesSF](https://x.com/BSidesSF): BSides San Francisco
+175. [@BSidesTampa](https://x.com/BSidesTampa): BSides Tampa
+176. [@BsidesORL](https://x.com/BsidesORL): BSides Orlando
+177. [@BSidesJax](https://x.com/BSidesJax): BSides Jacksonville
 
 ## Other conferences
-176. [@BlackHatEvents](https://x.com/BlackHatEvents): Black Hat
-177. [@HackerHalted](https://x.com/HackerHalted): Hacker Halted
-178. [@IEEESSP](https://x.com/IEEESSP): IEEE Symposium on Security and Privacy
-179. [@WiCySorg](https://x.com/WiCySorg): Women in CyberSecurity (WiCyS)
-180. [@Identiverse](https://x.com/Identiverse): Identiverse
-181. [@OneRSAC](https://x.com/OneRSAC): RSA Conference
+178. [@BlackHatEvents](https://x.com/BlackHatEvents): Black Hat
+179. [@HackerHalted](https://x.com/HackerHalted): Hacker Halted
+180. [@IEEESSP](https://x.com/IEEESSP): IEEE Symposium on Security and Privacy
+181. [@WiCySorg](https://x.com/WiCySorg): Women in CyberSecurity (WiCyS)
+182. [@Identiverse](https://x.com/Identiverse): Identiverse
+183. [@OneRSAC](https://x.com/OneRSAC): RSA Conference

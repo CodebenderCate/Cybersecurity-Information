@@ -16,7 +16,7 @@ A list of cybersecurity competitions that anyone with a .EDU email address can t
 - [HackerOne](https://www.hackerone.com/)
 - [Hacker Halted](https://www.hackerhalted.com)
 - [Embedded Capture the Flag (eCTF)](https://ectf.mitre.org)
-- [MITRE Cyber Academy](https://mitrecyberacademy.org/compete)
+- [MITRE Cyber Academy](https://ectf.mitre.org/)
 
 ## 📚 Reference Materials
 - [NSA Open Source](https://code.nsa.gov/)

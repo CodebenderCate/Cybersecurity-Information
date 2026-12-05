@@ -29,7 +29,7 @@ TBA = the organizer hasn't confirmed the dates yet. Events with confirmed dates 
 | [CYBERUK 2027](https://www.ncsc.gov.uk/section/keep-up-to-date/cyberuk) | UK NCSC’s flagship summit. | Liverpool, UK | May 11–13, 2027 | See website | Upcoming |
 | [IEEE Symposium (S\&P) 2027](https://sp2027.ieee-security.org/) | Peer-reviewed security research (workshops May 20). | Montreal, QC (Canada) | May 17–20, 2027 | See website | Upcoming |
 | [IAPP Canada Symposium](https://iapp.org/conference/iapp-canada-symposium) | Canadian privacy law and data protection (training May 25–26). | Toronto, ON (Canada) | May 25–28, 2027 | See website | Upcoming |
-| [NICE Conference](https://www.nist.gov/news-events/events/18th-annual-nice-conference-and-expo) | NIST-led event on cyber workforce and education. | TBA | June 7–9, 2027 | See website | Upcoming |
+| [NICE Conference](https://niceconference.org/) | NIST-led event on cyber workforce and education. | TBA | June 7–9, 2027 | See website | Upcoming |
 | [Infosecurity Europe 2027](https://www.infosecurityeurope.com/) | Europe's central info-sec gathering. | London, UK | June 8–10, 2027 | Free (Visitors) | Upcoming |
 | [Gartner Cybersecurity & Risk Mgmt Summit](https://www.gartner.com/en/conferences/na/security-risk-management-us) | Risk management and CISO strategy (formerly Security & Risk Mgmt Summit). | National Harbor, MD | June 14–16, 2027 | See website | Upcoming |
 | [Identiverse 2027](https://events.identiverse.com/2027) | Identity management, IAM, and privacy tech. | Las Vegas, NV | June 28–July 1, 2027 | See website | Upcoming |
