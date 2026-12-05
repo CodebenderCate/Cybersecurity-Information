@@ -19,11 +19,10 @@ A list of cybersecurity competitions that anyone with a .EDU email address can t
 - [MITRE Cyber Academy](https://mitrecyberacademy.org/compete)
 
 ## 📚 Reference Materials
-- [NSA Open Source](https://www.nsa.gov/resources/everyone)
-- [CIA Hacking Tools](https://github.com/Grimsfury/CIA-Hacking-Tools)
+- [NSA Open Source](https://code.nsa.gov/)
 - [Google Search Operators: The Complete List](https://ahrefs.com/blog/google-advanced-search-operators)
 - [Director of National Intelligence Open Source Center](https://irp.fas.org/dni/osc/index.html)
-- [PacketLife Cheat Sheet Library](https://packetlife.net/library/cheat-sheets)
+- [PacketLife Cheat Sheets and Captures](https://codebendercate.com/guides/lists/packetlife/)
 
 ## ⚔️ Red Team / Blue Team
 - [Clint Bodungen's ThreatGen Red vs Blue](https://threatgen.com/red-vs-blue/)
