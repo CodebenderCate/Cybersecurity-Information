@@ -1,4 +1,4 @@
-# Cybersecurity Conferences (2026–2027)
+# Cybersecurity Conferences
 ## Use this list to track key industry events across the US, UK, and Canada.
 
 ## 2027 Events
