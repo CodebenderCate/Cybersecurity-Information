@@ -13,5 +13,5 @@ I try to keep lists of things I can reference later. People started asking me to
 ## 📚 Table of Contents
 - 🏆 [Collegiate Cyber Competitions](<Collegiate Cyber Competitions.md>)
 - 🪙 [NCL Tips](<NCL Tips.md>)
-- 🎤 [Cybersecurity Conferences 2026](<Cybersecurity Conferences 2026.md>)
+- 🎤 [Cybersecurity Conferences](<Cybersecurity Conferences.md>)
 - 🐦 [Twitter Lists](TwitterLists/readme.md)
