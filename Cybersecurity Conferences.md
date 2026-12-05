@@ -7,6 +7,7 @@
 | [Black Hat Europe 2026](https://www.blackhat.com/europe/) | Trainings, summits, and briefings (trainings Dec 7, briefings Dec 9–10). | London, UK | Dec 7–10, 2026 | See website | Upcoming |
 
 ## 2027 Events
+TBA = the organizer hasn't confirmed the dates yet. Events with confirmed dates come first.
 
 | Name | Description | Location | Dates | Prices | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -41,5 +42,10 @@
 | [OWASP Global AppSec US](https://owasp.org/events/) | App security and DevSecOps flagship. | Atlanta, GA | Sept 20–24, 2027 | $1,200+ | Upcoming |
 | [Dreamforce 2027](https://www.salesforce.com/dreamforce/) | AI, CRM, and cloud ecosystem flagship. | San Francisco, CA | Sept 21–23, 2027 | See website | Upcoming |
 | [Hacker Halted 2027](https://hackerhalted.com/) | Ethical hacking and security leadership (training Oct 10–13). | Atlanta, GA | Oct 14–15, 2027 | See website | Upcoming |
-| [Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us) | High-level IT and CIO infrastructure strategy. | Orlando, FL | Oct 18–21, 2027 | $4,500+ | Upcoming |
-| [AWS re:Invent 2027](https://reinvent.awsevents.com/) | Massive cloud, AI, and architecture summit. | Las Vegas, NV | Nov 29–Dec 3, 2027 | $2,000+ | Upcoming |
+| [AWS re:Invent 2027](https://reinvent.awsevents.com/) | Massive cloud, AI, and architecture summit. | Las Vegas, NV | TBA | $2,000+ | Upcoming |
+| [BSides Las Vegas 2027](https://bsideslv.org/) | Community infosec con during "hacker summer camp." | Las Vegas, NV | TBA | See website | Upcoming |
+| [BSidesOK 2027](https://sessionize.com/bsidesok-2027) | Community-led offensive/defensive security. | Glenpool, OK | TBA | See website | Upcoming |
+| [CyberBay 2027](https://cyberbay.org/) | Tampa Bay cybersecurity summit. | Tampa, FL | TBA | See website | Upcoming |
+| [Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us) | High-level IT and CIO infrastructure strategy. | Orlando, FL | TBA | $4,500+ | Upcoming |
+| [Microsoft Ignite 2027](https://ignite.microsoft.com/) | Dev and IT pro-focused product roadmap. | TBA | TBA | See website | Upcoming |
+| [SecTor 2027](https://www.blackhat.com/sector/) | Black Hat's security conference in Canada. | Toronto, ON (Canada) | TBA | See website | Upcoming |
