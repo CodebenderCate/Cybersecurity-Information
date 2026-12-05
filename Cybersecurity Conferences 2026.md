@@ -1,7 +1,32 @@
 # Cybersecurity Conferences (2026–2027)
 ## Use this list to track key industry events across the US, UK, and Canada.
 
+## 2027 Events
+
+| Name | Description | Location | Dates | Prices | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Cisco Live EMEA](https://www.ciscolive.com/emea/) | Networking and security for the EMEA region. | London, UK | Feb 8–12, 2027 | £2,000+ | Upcoming |
+| [FAST '27](https://www.usenix.org/conference/fast27) | Conf. on File and Storage Technologies. | Renton, WA | Feb 23–25, 2027 | $800 - $1,100 | Upcoming |
+| [Gartner CIO Forum](https://www.gartner.com/en/conferences/na/cio-us-east) | Leadership strategy for IT executives. | Hollywood, FL | Mar 22–23, 2027 | $4,000+ | Upcoming |
+| [RSA Conference 2027](https://www.rsaconference.com/usa) | The largest global commercial cybersecurity expo. | San Francisco, CA | Apr 5–8, 2027 | $2,000 - $3,000 | Upcoming |
+| [IAPP UK Intensive](https://iapp.org/conferences) | Privacy, AI governance, and cybersecurity law. | London, UK | Apr 5–8, 2027 | £1,200 - £1,800 | Upcoming |
+| [SREcon27 Americas](https://www.usenix.org/conference/srecon27americas) | Site Reliability Engineering and IT Ops. | Seattle, WA | Apr 12–14, 2027 | $1,000 - $1,400 | Upcoming |
+| [ITS America 2027](https://itsamericaevents.com/) | Next-generation transportation technology and IT. | Salt Lake City, UT | Apr 12–15, 2027 | $800+ | Upcoming |
+| [NSDI '27](https://www.usenix.org/conference/nsdi27) | Networked systems architecture research. | Providence, RI | May 11–13, 2027 | $800 - $1,200 | Upcoming |
+| [Infosecurity Europe 2027](https://www.infosecurityeurope.com/) | Europe's central info-sec gathering. | London, UK | June 1–3, 2027 | Free (Visitors) | Upcoming |
+| [Black Hat USA 2027](https://www.blackhat.com/us-27/) | Elite research and intensive security trainings. | Las Vegas, NV | July 31–Aug 5, 2027 | $2,500 - $3,500 | Upcoming |
+| [DEF CON 35](https://defcon.org/) | The defining underground hacker convention. | Las Vegas, NV | Aug 5–8, 2027 | $480 - $650 | Upcoming |
+| [USENIX Security '27](https://www.usenix.org/conference/usenixsecurity27) | 36th USENIX Security Symposium. | Denver, CO | Aug 11–13, 2027 | $900 - $1,200 | Upcoming |
+| [IAPP Data Protection](https://iapp.org/conferences) | Privacy and security data governance. | Vancouver, BC (Canada) | Sept 14–17, 2027 | $1,500+ | Upcoming |
+| [OWASP Global AppSec US](https://owasp.org/events/) | App security and DevSecOps flagship. | Atlanta, GA | Sept 20–24, 2027 | $1,200+ | Upcoming |
+| [Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us) | High-level IT and CIO infrastructure strategy. | Orlando, FL | Oct 18–21, 2027 | $4,500+ | Upcoming |
+| [AWS re:Invent 2027](https://reinvent.awsevents.com/) | Massive cloud, AI, and architecture summit. | Las Vegas, NV | Nov 29–Dec 3, 2027 | $2,000+ | Upcoming |
+
 ## 2026 Events
+Every 2026 event on this list has passed.
+
+<details>
+<summary>Show the 2026 events</summary>
 
 | Name | Description | Location | Dates | Prices | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -37,37 +62,18 @@
 | ~~[NICE Conference](https://www.nist.gov/nice/conference)~~ | ~~NIST-led event on cyber workforce/education.~~ | ~~Philadelphia, PA~~ | ~~June 1–3, 2026~~ | ~~$600 - $900~~ | Passed |
 | ~~[Infosecurity Europe](https://www.infosecurityeurope.com/)~~ | ~~UK’s largest cybersecurity trade show.~~ | ~~London, UK~~ | ~~June 2–4, 2026~~ | ~~Free (Visitors)~~ | Passed |
 | ~~[Identiverse 2026](https://identiverse.com/)~~ | ~~Identity management, IAM, and privacy tech.~~ | ~~Las Vegas, NV~~ | ~~June 15–18, 2026~~ | ~~$1,500 - $2,200~~ | Passed |
-| [SANSFIRE 2026](https://www.sans.org/cyber-security-training-events/sansfire-2026/) | Massive technical training intensive. | Washington, DC | July 13–18, 2026 | $6,000 - $9,000 | Upcoming |
-| [OSDI '26](https://www.usenix.org/conference/osdi26) | Symposium on Operating Systems Design. | Seattle, WA | July 13–15, 2026 | $800 - $1,100 | Upcoming |
-| [Black Hat USA 2026](https://www.blackhat.com/us-26/) | Technical briefings and elite training labs. | Las Vegas, NV | Aug 1–6, 2026 | $2,500 - $3,500 | Upcoming |
-| [BSides Las Vegas 2026](https://bsideslv.org/) | Community infosec con during "hacker summer camp." | Las Vegas, NV | Aug 3–5, 2026 | Free (Donations) | Upcoming |
-| [DEF CON 34](https://defcon.org/) | Global community hacker convention. | Las Vegas, NV | Aug 6–9, 2026 | $450 - $600 | Upcoming |
-| [VehicleSec '26](https://www.usenix.org/conference/vehiclesec26) | Symposium on Vehicle Security and Privacy. | Baltimore, MD | Aug 10–11, 2026 | $600 - $900 | Upcoming |
-| [USENIX Security '26](https://www.usenix.org/conference/usenixsecurity26) | Major peer-reviewed security symposium. | Baltimore, MD | Aug 12–14, 2026 | $900 - $1,200 | Upcoming |
-| [Dreamforce 2026](https://www.salesforce.com/dreamforce/) | AI, CRM, and cloud ecosystem flagship. | San Francisco, CA | Sept 15–17, 2026 | $1,800 - $2,300 | Upcoming |
-| [Hacker Halted 2026](https://hackerhalted.com/) | Cybersecurity conference focused on ethical hacking, emerging threats, security leadership, training, and hands-on security education. | Atlanta, GA | Oct 8–9, 2026 (Pre-conference training Oct 4–7, 2026) | $199 - $214 | Upcoming |
-| [Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us) | CIO-level strategy and IT leadership. | Orlando, FL | Oct 19–22, 2026 | $4,500+ | Upcoming |
-| [OWASP Global AppSec US](https://owasp.org/events/) | Application and software security flagship. | San Francisco, CA | Nov 2–6, 2026 | $1,200 - $1,800 | Upcoming |
-| [Microsoft Ignite 2026](https://ignite.microsoft.com/) | Dev and IT pro-focused product roadmap. | San Francisco, CA | Nov 17–20, 2026 | $1,800 - $2,200 | Upcoming |
-| [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/) | Premier cloud and AI summit (now includes re:Inforce security track). | Las Vegas, NV | Nov 30–Dec 4, 2026 | $2,000+ | Upcoming |
+| ~~[SANSFIRE 2026](https://www.sans.org/cyber-security-training-events/sansfire-2026/)~~ | ~~Massive technical training intensive.~~ | ~~Washington, DC~~ | ~~July 13–18, 2026~~ | ~~$6,000 - $9,000~~ | Passed |
+| ~~[OSDI '26](https://www.usenix.org/conference/osdi26)~~ | ~~Symposium on Operating Systems Design.~~ | ~~Seattle, WA~~ | ~~July 13–15, 2026~~ | ~~$800 - $1,100~~ | Passed |
+| ~~[Black Hat USA 2026](https://www.blackhat.com/us-26/)~~ | ~~Technical briefings and elite training labs.~~ | ~~Las Vegas, NV~~ | ~~Aug 1–6, 2026~~ | ~~$2,500 - $3,500~~ | Passed |
+| ~~[BSides Las Vegas 2026](https://bsideslv.org/)~~ | ~~Community infosec con during "hacker summer camp."~~ | ~~Las Vegas, NV~~ | ~~Aug 3–5, 2026~~ | ~~Free (Donations)~~ | Passed |
+| ~~[DEF CON 34](https://defcon.org/)~~ | ~~Global community hacker convention.~~ | ~~Las Vegas, NV~~ | ~~Aug 6–9, 2026~~ | ~~$450 - $600~~ | Passed |
+| ~~[VehicleSec '26](https://www.usenix.org/conference/vehiclesec26)~~ | ~~Symposium on Vehicle Security and Privacy.~~ | ~~Baltimore, MD~~ | ~~Aug 10–11, 2026~~ | ~~$600 - $900~~ | Passed |
+| ~~[USENIX Security '26](https://www.usenix.org/conference/usenixsecurity26)~~ | ~~Major peer-reviewed security symposium.~~ | ~~Baltimore, MD~~ | ~~Aug 12–14, 2026~~ | ~~$900 - $1,200~~ | Passed |
+| ~~[Dreamforce 2026](https://www.salesforce.com/dreamforce/)~~ | ~~AI, CRM, and cloud ecosystem flagship.~~ | ~~San Francisco, CA~~ | ~~Sept 15–17, 2026~~ | ~~$1,800 - $2,300~~ | Passed |
+| ~~[Hacker Halted 2026](https://hackerhalted.com/)~~ | ~~Cybersecurity conference focused on ethical hacking, emerging threats, security leadership, training, and hands-on security education.~~ | ~~Atlanta, GA~~ | ~~Oct 8–9, 2026 (Pre-conference training Oct 4–7, 2026)~~ | ~~$199 - $214~~ | Passed |
+| ~~[Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us)~~ | ~~CIO-level strategy and IT leadership.~~ | ~~Orlando, FL~~ | ~~Oct 19–22, 2026~~ | ~~$4,500+~~ | Passed |
+| ~~[OWASP Global AppSec US](https://owasp.org/events/)~~ | ~~Application and software security flagship.~~ | ~~San Francisco, CA~~ | ~~Nov 2–6, 2026~~ | ~~$1,200 - $1,800~~ | Passed |
+| ~~[Microsoft Ignite 2026](https://ignite.microsoft.com/)~~ | ~~Dev and IT pro-focused product roadmap.~~ | ~~San Francisco, CA~~ | ~~Nov 17–20, 2026~~ | ~~$1,800 - $2,200~~ | Passed |
+| ~~[AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/)~~ | ~~Premier cloud and AI summit (now includes re:Inforce security track).~~ | ~~Las Vegas, NV~~ | ~~Nov 30–Dec 4, 2026~~ | ~~$2,000+~~ | Passed |
 
-## 2027 Events
-
-| Name | Description | Location | Dates | Prices | Status |
-| --- | --- | --- | --- | --- | --- |
-| [Cisco Live EMEA](https://www.ciscolive.com/emea/) | Networking and security for the EMEA region. | London, UK | Feb 8–12, 2027 | £2,000+ | Upcoming |
-| [FAST '27](https://www.usenix.org/conference/fast27) | Conf. on File and Storage Technologies. | Renton, WA | Feb 23–25, 2027 | $800 - $1,100 | Upcoming |
-| [Gartner CIO Forum](https://www.gartner.com/en/conferences/na/cio-us-east) | Leadership strategy for IT executives. | Hollywood, FL | Mar 22–23, 2027 | $4,000+ | Upcoming |
-| [RSA Conference 2027](https://www.rsaconference.com/usa) | The largest global commercial cybersecurity expo. | San Francisco, CA | Apr 5–8, 2027 | $2,000 - $3,000 | Upcoming |
-| [IAPP UK Intensive](https://iapp.org/conferences) | Privacy, AI governance, and cybersecurity law. | London, UK | Apr 5–8, 2027 | £1,200 - £1,800 | Upcoming |
-| [SREcon27 Americas](https://www.usenix.org/conference/srecon27americas) | Site Reliability Engineering and IT Ops. | Seattle, WA | Apr 12–14, 2027 | $1,000 - $1,400 | Upcoming |
-| [ITS America 2027](https://itsamericaevents.com/) | Next-generation transportation technology and IT. | Salt Lake City, UT | Apr 12–15, 2027 | $800+ | Upcoming |
-| [NSDI '27](https://www.usenix.org/conference/nsdi27) | Networked systems architecture research. | Providence, RI | May 11–13, 2027 | $800 - $1,200 | Upcoming |
-| [Infosecurity Europe 2027](https://www.infosecurityeurope.com/) | Europe's central info-sec gathering. | London, UK | June 1–3, 2027 | Free (Visitors) | Upcoming |
-| [Black Hat USA 2027](https://www.blackhat.com/us-27/) | Elite research and intensive security trainings. | Las Vegas, NV | July 31–Aug 5, 2027 | $2,500 - $3,500 | Upcoming |
-| [DEF CON 35](https://defcon.org/) | The defining underground hacker convention. | Las Vegas, NV | Aug 5–8, 2027 | $480 - $650 | Upcoming |
-| [USENIX Security '27](https://www.usenix.org/conference/usenixsecurity27) | 36th USENIX Security Symposium. | Denver, CO | Aug 11–13, 2027 | $900 - $1,200 | Upcoming |
-| [IAPP Data Protection](https://iapp.org/conferences) | Privacy and security data governance. | Vancouver, BC (Canada) | Sept 14–17, 2027 | $1,500+ | Upcoming |
-| [OWASP Global AppSec US](https://owasp.org/events/) | App security and DevSecOps flagship. | Atlanta, GA | Sept 20–24, 2027 | $1,200+ | Upcoming |
-| [Gartner IT Symposium/Xpo](https://www.gartner.com/en/conferences/na/symposium-us) | High-level IT and CIO infrastructure strategy. | Orlando, FL | Oct 18–21, 2027 | $4,500+ | Upcoming |
-| [AWS re:Invent 2027](https://reinvent.awsevents.com/) | Massive cloud, AI, and architecture summit. | Las Vegas, NV | Nov 29–Dec 3, 2027 | $2,000+ | Upcoming |
+</details>
