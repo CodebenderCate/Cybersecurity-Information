@@ -1,6 +1,41 @@
 ## Author: <a href="https://github.com/brimstone">@brimstone</a></b><br />
 This is just a backup
 
+## My 2026 picks
+Accounts I recommend following in 2026. I added these; they aren't part of the @brimstone backup.
+<table>
+<tr><td>
+<b><a href="https://x.com/cthulhu_answers">@cthulhu_answers</a></b><br />
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/tib3rius">@tib3rius</a></b><br />
+<ul>
+<li>Penetration tester who specializes in web application hacking, and makes courses and videos</li>
+</ul>
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/medus4">@medus4</a></b><br />
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/endingwithali">@endingwithali</a></b><br />
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/uwu_underground">@uwu_underground</a></b><br />
+<ul>
+<li>A music project from the cybersecurity scene</li>
+</ul>
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/vxunderground">@vxunderground</a></b><br />
+<ul>
+<li>vx-underground: a large collection of malware source code, samples and papers</li>
+</ul>
+</td></tr>
+<tr><td>
+<b><a href="https://x.com/traceix">@traceix</a></b><br />
+</td></tr>
+</table>
+
 ## Security
 <table>
 <tr><td><a href="https://twitter.com/tmpout"><img src="https://pbs.twimg.com/profile_images/1361836075044462595/bUqtK3DT_200x200.jpg"></a></td><td>
